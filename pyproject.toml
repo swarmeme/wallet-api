@@ -1,0 +1,9 @@
+[project]
+name = "wallet-api"
+version = "0.1.0"
+description = "Small dependency-free wallet HTTP API"
+requires-python = ">=3.10"
+
+[tool.unittest]
+start-directory = "tests"
+
